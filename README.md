@@ -1,7 +1,6 @@
 # PneumoniaMNIST Binary Classification (Week 5)
 
 A PyTorch CNN classifier trained on **PneumoniaMNIST** (`medmnist`) to distinguish normal vs. pneumonia chest X-ray images ($28 \times 28$ grayscale).
-
 ## Dataset Split
 - **Train:** 4,708 images
 - **Validation:** 524 images
